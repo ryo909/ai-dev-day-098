@@ -1,0 +1,22 @@
+{
+  "day": "Day098",
+  "title": "持ち寄り割り勘レシート",
+  "purpose_line_ja": "持ち寄りや共同購入の支払いを、内訳が見える送信用レシートにするツールです。",
+  "use_case_line_ja": "集まりの後、立て替え額や持ち寄り分を軽く共有したい時に使います。",
+  "input_panel_title": "品目・金額・払った人を足す",
+  "input_label": "item_price_payer_participant_rows",
+  "start_sample": "飲み物 / 1200 | 紙皿とカップ / 680 | 差し入れケーキ / 2100",
+  "how_it_works_line_ja": "送信用レシートと確認金額を見る。",
+  "main_cta": "持ち寄り後で試す",
+  "output_label": "送れる内訳です",
+  "output_preview_sample": "細長いレシートに品目と参加者チップが並び、最後に軽い一言スタンプが押される画面",
+  "output_preview_result": "送信用の持ち寄りレシートカード",
+  "result_object_label": "送信用レシート",
+  "preview_tokens": [
+    "共有レシートコンポーザー",
+    "ネタ共有",
+    "送信用の持ち寄りレシートカード"
+  ],
+  "ui_variant": "receipt",
+  "palette_motif": "割り勘レシートアンバー"
+}

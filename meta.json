@@ -1,0 +1,191 @@
+{
+  "day": "Day098",
+  "title": "Group Tab Receipt Maker",
+  "description": "持ち寄りや共同購入の支払いを、内訳が見える送信用レシートにするツール",
+  "genre": "productivity",
+  "theme": "Custom",
+  "story_summary": "集まりの後、立て替え額や持ち寄り分を軽く共有したい時 / お金の話を、軽く確認できる共有物として送れる。",
+  "tool_name": "Group Tab Receipt Maker",
+  "core_action": "share_receipt_compose",
+  "twist": "気まずい精算が、少し笑えるレシートに変わる。",
+  "one_sentence": "持ち寄りや共同購入の支払いを、内訳が見える送信用レシートにするツール",
+  "display_name_ja": "持ち寄り割り勘レシート",
+  "purpose_line_ja": "持ち寄りや共同購入の支払いを、内訳が見える送信用レシートにするツールです。",
+  "use_case_line_ja": "集まりの後、立て替え額や持ち寄り分を軽く共有したい時に使います。",
+  "how_it_works_line_ja": "送信用レシートと確認金額を見る。",
+  "simple_steps_ja": [
+    "項目を入れる",
+    "追加や編集をする",
+    "結果を見る"
+  ],
+  "one_line_concept": "持ち寄りや共同購入の支払いを、内訳が見える送信用レシートにするツール",
+  "value_category": "ネタ共有",
+  "target_moment": "集まりの後、立て替え額や持ち寄り分を軽く共有したい時",
+  "user_pain": "金額だけ送ると冷たく、内訳を長文で説明すると重くなる。",
+  "current_workaround": "電卓、割り勘アプリ、レシート写真、チャットでの長文説明。",
+  "why_this_wins": "品目、払った人、参加者、メモを入れると、支払い内訳と一言つきの送れるレシートになる。",
+  "primary_payoff": "お金の話を、軽く確認できる共有物として送れる。",
+  "repeat_reason": "集まり、品目、参加者、割り方が毎回違うから。",
+  "first_20_seconds_flow": [
+    "品目、金額、払った人を自由入力する",
+    "参加者と割り方メモを編集する",
+    "送信用レシートと確認金額を見る"
+  ],
+  "input_model": "item_price_payer_participant_rows",
+  "tool_shape": "共有レシートコンポーザー",
+  "practical_use_requirements": {
+    "free_input": true,
+    "sample_as_starting_point": true,
+    "user_can_add_items": true,
+    "user_can_edit_items": true,
+    "user_can_delete_items": true,
+    "result_changes_with_input": true,
+    "fixed_default_choices_only_forbidden": true
+  },
+  "output_artifact": "送信用の持ち寄りレシートカード",
+  "empty_state_value": "飲み物、紙皿、差し入れのサンプルを編集すると、レシート金額と見出しが変わる。",
+  "delight_hook": "気まずい精算が、少し笑えるレシートに変わる。",
+  "share_hook": "画像化してグループチャットに送れる。",
+  "interaction_hook": "最初の20秒で入力に応じた結果が変わる",
+  "capture_hook": "細長いレシートに品目と参加者チップが並び、最後に軽い一言スタンプが押される画面",
+  "media_ready_score": 5,
+  "build_to_value_ratio": 5,
+  "problem_family": "group_tab_receipt_share",
+  "input_mode": "editable_payment_rows",
+  "interaction_pattern": "receipt_layout_compose",
+  "output_mode": "shareable_receipt_card",
+  "output_label": "送れる内訳です",
+  "visual_shape": "group_receipt",
+  "emotional_payoff": "精算の言い出しにくさが減る",
+  "social_angle": "share",
+  "visual_hook": "細長いレシートに品目と参加者チップが並び、最後に軽い一言スタンプが押される画面",
+  "source_batch_id": "batch-093-099",
+  "family": "group_tab_receipt_share",
+  "mechanic": "receipt_layout_compose",
+  "input_style": "editable_payment_rows",
+  "output_style": "shareable_receipt_card",
+  "audience_promise": "お金の話を、軽く確認できる共有物として送れる。",
+  "publish_hook": "品目、払った人、参加者、メモを入れると、支払い内訳と一言つきの送れるレシートになる。",
+  "engine": "brief_locked_rows",
+  "interaction_archetype": "receipt_layout_compose",
+  "page_archetype": "payment_rows_with_receipt_preview",
+  "ui_variant": "receipt",
+  "intro_variant": "group_receipt",
+  "interaction_model": "editable_payment_rows_to_share_receipt",
+  "primary_layout": "payment_rows_with_receipt_preview",
+  "result_presentation_style": "share_ready_receipt_card",
+  "palette_motif": "割り勘レシートアンバー",
+  "main_cta": "持ち寄り後で試す",
+  "input_panel_title": "品目・金額・払った人を足す",
+  "sample_panel_title": "3人の持ち寄りで試す",
+  "guide_panel_title": "送れるレシートの見どころ",
+  "hero_panel_label": "送信用レシート",
+  "output_shape": "group_receipt",
+  "state_model": "receipt_layout_compose_state",
+  "core_loop": "editable_payment_rows -> receipt_layout_compose -> shareable_receipt_card",
+  "component_pack": "group_receipt+shareable_receipt_card",
+  "scaffold_id": "locked_brief_workbench",
+  "single_shot_text_generator": false,
+  "original_twist": "気まずい精算が、少し笑えるレシートに変わる。",
+  "original_one_sentence": "持ち寄りや共同購入の支払いを、内訳が見える送信用レシートにするツール",
+  "enhancement_source": "",
+  "enhancement_candidate_id": "",
+  "enhancement_adopted": false,
+  "kill_condition": [
+    "使う瞬間が一文で言えない",
+    "結果物が入力に応じて変わらない",
+    "既存ツールの見た目差分だけになる"
+  ],
+  "plan_scores": {
+    "moment_clarity": 5,
+    "value_speed": 5,
+    "workaround_advantage": 4,
+    "output_strength": 5,
+    "repeatability": 4,
+    "delight_shareability": 5,
+    "build_efficiency": 5
+  },
+  "portfolio_decision": "Pass",
+  "biggest_weakness": "ネタ寄りにしすぎると実用性が落ちる",
+  "revision_note": "内訳と金額確認を主役にし、遊びはレシートの見出しとスタンプだけに留める。",
+  "revise_priorities": [],
+  "adopted_next_batch_complexity": false,
+  "adopted_next_batch_components": false,
+  "adopted_next_batch_enhancement": false,
+  "next_batch_plan_source": "",
+  "next_batch_slot": null,
+  "next_batch_recommended_components": [],
+  "next_batch_recommended_enhancement": false,
+  "keywords": [
+    "ネタ共有",
+    "共有レシートコンポーザー",
+    "group_tab_receipt_share"
+  ],
+  "repo_name": "ai-dev-day-098",
+  "pages_url": "https://ryo909.github.io/ai-dev-day-098/",
+  "youtube_enabled": false,
+  "build_config": {
+    "ui_variant": "receipt",
+    "intro_variant": "group_receipt",
+    "interaction_model": "editable_payment_rows_to_share_receipt",
+    "primary_layout": "payment_rows_with_receipt_preview",
+    "result_presentation_style": "share_ready_receipt_card",
+    "palette_motif": "割り勘レシートアンバー",
+    "main_cta": "持ち寄り後で試す",
+    "input_panel_title": "品目・金額・払った人を足す",
+    "sample_panel_title": "3人の持ち寄りで試す",
+    "guide_panel_title": "送れるレシートの見どころ",
+    "hero_panel_label": "送信用レシート",
+    "output_label": "送れる内訳です",
+    "theme": {
+      "a": "#ff934f",
+      "b": "#ff5f6d",
+      "bg": "#fff8ef",
+      "panel": "#ffffff",
+      "ink": "#2a1d12"
+    },
+    "fields": [
+      {
+        "key": "item",
+        "label": "品目",
+        "placeholder": "飲み物"
+      },
+      {
+        "key": "price",
+        "label": "金額円",
+        "placeholder": "1200"
+      },
+      {
+        "key": "payer",
+        "label": "払った人",
+        "placeholder": "Aさん"
+      },
+      {
+        "key": "memo",
+        "label": "メモ",
+        "placeholder": "みんな用"
+      }
+    ],
+    "sample": [
+      {
+        "item": "飲み物",
+        "price": "1200",
+        "payer": "Aさん",
+        "memo": "みんな用"
+      },
+      {
+        "item": "紙皿とカップ",
+        "price": "680",
+        "payer": "Bさん",
+        "memo": "消耗品"
+      },
+      {
+        "item": "差し入れケーキ",
+        "price": "2100",
+        "payer": "Cさん",
+        "memo": "甘いもの"
+      }
+    ],
+    "options": {}
+  }
+}

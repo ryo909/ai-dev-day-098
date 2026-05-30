@@ -1,0 +1,11 @@
+{
+  "title": "持ち寄り割り勘レシート",
+  "archetype": "receipt_layout_compose",
+  "interaction_model": "editable_payment_rows_to_share_receipt",
+  "primary_layout": "payment_rows_with_receipt_preview",
+  "result_presentation_style": "share_ready_receipt_card",
+  "palette_motif": "割り勘レシートアンバー",
+  "main_cta": "持ち寄り後で試す",
+  "intro_variant": "group_receipt",
+  "ui_variant": "receipt"
+}

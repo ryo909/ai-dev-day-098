@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="持ち寄りや共同購入の支払いを、内訳が見える送信用レシートにするツールです。">
+  <title>Day098 — 持ち寄り割り勘レシート</title>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+  <div id="app" data-ui-variant="receipt" data-primary-layout="payment_rows_with_receipt_preview">
+    <section class="first-view first-view--receipt" data-ready-role="first-view">
+      <div class="first-view__top">
+        <div>
+          <p class="mini-label">Day098</p>
+          <p class="first-view__eyebrow">割り勘レシートアンバー</p>
+        </div>
+        <a class="intro-link" href="https://github.com/ryo909/ai-dev-day-098" target="_blank" rel="noopener">GitHub</a>
+      </div>
+      <div class="first-view__grid">
+        <article class="fv-block" data-ready-role="identity-block">
+          <p class="fv-kicker">何のツールか</p>
+          <h1 data-ready-role="title">持ち寄り割り勘レシート</h1>
+          <p class="fv-purpose">持ち寄りや共同購入の支払いを、内訳が見える送信用レシートにするツールです。</p>
+          <div class="fv-context"><span>こんな時に使う</span><strong>集まりの後、立て替え額や持ち寄り分を軽く共有したい時に使います。</strong></div>
+          <ol class="fv-steps"><li>項目を入れる</li><li>追加や編集をする</li><li>結果を見る</li></ol>
+        </article>
+        <article class="fv-block" data-ready-role="start-block">
+          <p class="fv-kicker">最初にやること</p>
+          <h2>品目・金額・払った人を足す</h2>
+          <p class="fv-helper">サンプルは編集用です。自分の項目を追加・編集・削除できます。</p>
+          <button id="sampleFillBtn" class="primary-intro-btn" data-ready-role="primary-cta">持ち寄り後で試す</button>
+          <p class="fv-inline-note">送信用レシートと確認金額を見る。</p>
+        </article>
+        <article class="fv-block" data-ready-role="output-preview">
+          <p class="fv-kicker">押すと返るもの</p>
+          <h2>送れる内訳です</h2>
+          <p class="fv-preview-copy">細長いレシートに品目と参加者チップが並び、最後に軽い一言スタンプが押される画面</p>
+          <div class="fv-preview-tokens"><span class="preview-token">送信用の持ち寄りレシートカード</span><span class="preview-token">共有レシートコンポーザー</span><span class="preview-token">集まり、品目、参加者、割り方が毎回違うから。</span></div>
+          <div class="fv-preview-card"><span>送信用レシート</span><strong>送信用の持ち寄りレシートカード</strong></div>
+        </article>
+      </div>
+    </section>
+
+    <main class="tool-shell tool-shell--receipt">
+      <section class="work-card input-card">
+        <div class="section-head">
+          <span>品目・金額・払った人を足す</span>
+          <button id="addRowBtn" class="secondary-btn">項目を追加</button>
+        </div>
+        <p class="hint">入力欄は自由に書き換えられます。削除しても結果がすぐ変わります。</p>
+        <div id="rowEditor" class="row-editor"></div>
+      </section>
+      <section class="work-card result-card-main">
+        <div class="section-head">
+          <span>送信用レシート</span>
+          <strong id="heroStat">準備中</strong>
+        </div>
+        <p id="resultLead" class="hint">飲み物、紙皿、差し入れのサンプルを編集すると、レシート金額と見出しが変わる。</p>
+        <div id="statusStrip" class="status-strip"></div>
+        <div id="briefResultZone" class="result-zone"></div>
+      </section>
+      <section class="work-card guide-card">
+        <div class="section-head"><span>送れるレシートの見どころ</span></div>
+        <p>品目、払った人、参加者、メモを入れると、支払い内訳と一言つきの送れるレシートになる。</p>
+      </section>
+    </main>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
